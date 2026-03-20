@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="PT-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Banco Moon</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Banco Moon</h1>
+
+      <div id="infobanco">
+        <div id="texto">
+          <h2>Olá <span id="nomeSaudacao"></span></h2>
+          <div id="organizasaldo">
+            <label> <input type="checkbox" id="mostrarsaldo" /></label>
+            <p>Saldo:<span id="saldo">0</span></p>
+          </div>
+        </div>
+        <div class="botoes" id="transacoes">
+          <button id="dep" onclick="abrirpagina('deposito.html')">
+            Depositar
+          </button>
+          <button id="saque" onclick="abrirpagina('saque.html')">Sacar</button>
+          <button id="pix" onclick="abrirpagina('pix.html')">Fazer Pix</button>
+          <button id="historico" onclick="abrirpagina('historico.html')">
+            Histórico
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="areaiframe">
+      <iframe id="iframe" src=""></iframe>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

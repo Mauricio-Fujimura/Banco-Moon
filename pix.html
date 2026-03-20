@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pix</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1 id="titulotransacao">Pix</h1>
+      <form id="fazerpix">
+        <div id="transacaoinfo">
+          <input
+            type="text"
+            id="chavePix"
+            placeholder="Chave Pix:"
+            class="inputtransacao"
+          />
+          <input
+            type="text"
+            id="valorPix"
+            placeholder="Pix: R$"
+            class="inputtransacao"
+          />
+        </div>
+        <div class="botoes">
+          <button type="submit" id="confirmarPix" class="confirmartransacao">
+            Fazer Pix
+          </button>
+        </div>
+      </form>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

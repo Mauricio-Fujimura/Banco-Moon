@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="PT-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Banco Moon login</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1 id="titulo">Banco Moon</h1>
+      <form id="formlogar">
+        <div id="info">
+          <label for="nome">Nome:</label>
+          <input
+            type="text"
+            id="nome"
+            placeholder="Digite seu nome:"
+            maxlength="100"
+          />
+          <label for="senha">Senha:</label>
+          <input
+            type="password"
+            id="senha"
+            placeholder="Mínimo 8 digitos:"
+            minlength="8"
+          />
+        </div>
+        <div class="botoes">
+          <button id="entrar" type="submit">Entrar</button>
+        </div>
+      </form>
+      <div class="botoes">
+        <div id="criar">
+          <a href="criarconta.html">
+            <label for="criarconta">Não tem uma conta?</label><br />
+            <button id="criarconta">Criar Conta</button>
+          </a>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
